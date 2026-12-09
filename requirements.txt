@@ -1,0 +1,5 @@
+# Everything the lesson and the playground need. Colab already has all of these.
+numpy>=1.26
+pandas>=2.0
+matplotlib>=3.8
+gradio>=6,<7
