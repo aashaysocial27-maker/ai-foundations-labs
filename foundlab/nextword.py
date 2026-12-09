@@ -90,7 +90,7 @@ class NGram:
             if w == "</s>":
                 break
             out.append(w); s.append(w)
-        return " ".join(out)
+        return re.sub(r" ([.,?!])", r"\1", " ".join(out))   # "today ." reads as "today."
 
 
 def how_much_learned() -> pd.DataFrame:

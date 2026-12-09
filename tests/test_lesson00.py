@@ -54,7 +54,7 @@ def test_tokens_and_embeddings():
 
 def test_next_word():
     assert len(nextword.sentences()) == 51
-    assert nextword.NGram(2).generate("your refund", 14, 1.0, 0) == "your refund was sent today ."
+    assert nextword.NGram(2).generate("your refund", 14, 1.0, 0) == "your refund was sent today."
 
 
 def test_exercises_and_quiz():
