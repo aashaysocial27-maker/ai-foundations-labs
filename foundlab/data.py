@@ -1,6 +1,6 @@
 """ExampleBank's payments: pairs of payments to the same merchant, and whether the second was a mistake (a duplicate).
 
-ExampleBank, Asha and every payment here are invented for teaching. The patterns are the ones real duplicate-payment
+ExampleBank, John and every payment here are invented for teaching. The patterns are the ones real duplicate-payment
 teams see: a payment page times out, the customer presses Pay again, and the money goes twice.
 """
 from __future__ import annotations
@@ -55,10 +55,10 @@ def payments(split: str = "train") -> pd.DataFrame:
     return _rows(2000, 7) if split == "train" else _rows(1000, 11)
 
 
-# Three people the lesson follows. Asha's is the story that runs through every track.
+# Three people the lesson follows. John's is the story that runs through every track.
 PEOPLE = pd.DataFrame([
-    ("Asha", "electricity bill", 2340.0, 2340.0, 4.0, 1, 1,
-     "The payment page timed out, she pressed Pay again: ₹2,340 left her account twice."),
+    ("John", "electricity bill", 2340.0, 2340.0, 4.0, 1, 1,
+     "The payment page timed out, he pressed Pay again: ₹2,340 left his account twice."),
     ("Rahul", "coffee and snacks", 180.0, 180.0, 1.0, 0, 0,
      "Two coffees, one for a friend, a minute apart. On purpose."),
     ("Meera", "electricity bill", 2352.0, 2340.0, 25.0, 1, 1,

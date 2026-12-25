@@ -27,6 +27,6 @@
 9. At its core, what does an LLM do?
    **b) Predicts the next token, again and again**. Everything else (chat, code, summaries) is built on that one skill, learned at enormous scale.
 
-10. The toy model writes 'your refund was sent today' for Asha. Why can't you trust it?
-   **c) It continues patterns from its training text; it has never seen Asha's account**. Fluent isn't true. Give it the right facts (Track 2, RAG) and check it (Track 5, Evals).
+10. The toy model writes 'your refund was sent today' for John. Why can't you trust it?
+   **c) It continues patterns from its training text; it has never seen John's account**. Fluent isn't true. Give it the right facts (Track 2, RAG) and check it (Track 5, Evals).
 

@@ -11,9 +11,9 @@ CIRCLES = [  # outermost first
     ("Deep learning", "ML with neural networks: layers of simple units that learn their own features.",
      "A network that spots unusual card payments from the hour and the amount."),
     ("Generative AI", "Deep learning that makes new content: text, images, audio, code.",
-     "Drafting a reply to Asha's complaint."),
+     "Drafting a reply to John's complaint."),
     ("Large language models (LLMs)", "Generative AI for text: predict the next token, trained on enormous amounts of text.",
-     "The ExampleBank assistant that reads Asha's message and answers her."),
+     "The ExampleBank assistant that reads John's message and answers him."),
 ]
 
 TRACKS = [

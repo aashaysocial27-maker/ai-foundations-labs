@@ -43,9 +43,9 @@ def _big(text, color="#0f172a", sub=""):
 # ------------------------------------------------------------------ 1 · the map
 def brief_md() -> str:
     return ("**Start here.** Before the tracks, one picture: how *AI*, *machine learning*, *deep learning*, "
-            "*generative AI* and *LLMs* fit inside each other, and what each one does for **ExampleBank**, where Asha "
-            "was charged twice for her ₹2,340 electricity bill. Every tab is something you can run: a rule, a model "
-            "that learns, a tiny neural network, tokens, embeddings, and a model that writes. ExampleBank, Asha and "
+            "*generative AI* and *LLMs* fit inside each other, and what each one does for **ExampleBank**, where John "
+            "was charged twice for his ₹2,340 electricity bill. Every tab is something you can run: a rule, a model "
+            "that learns, a tiny neural network, tokens, embeddings, and a model that writes. ExampleBank, John and "
             "every number here are invented for teaching.")
 
 
@@ -208,7 +208,7 @@ def write_view(text: str, context: str, temperature: float, seed: float):
     m = NW.NGram(_ctx(context))
     out = m.generate(text or "", 30, float(temperature), int(seed))
     return (_big("It wrote:", BLUE) + f"<div style='font:18px system-ui;margin:6px 0'>“{out}”</div>"
-            "<div style='color:#b45309'>⚠️ Fluent isn't true: this model has never seen Asha's account. It continues "
+            "<div style='color:#b45309'>⚠️ Fluent isn't true: this model has never seen John's account. It continues "
             "patterns from its training text. Track 2 (RAG) gives a model the real facts; Track 5 (Evals) checks it.</div>")
 
 
@@ -241,7 +241,7 @@ def build_ui():
             rt = gr.Dataframe(label="Rule vs model on 1,000 new payments", wrap=True)
             rw = gr.Dataframe(label="What the model learned (its weights)")
             rl = gr.Plot(label="The loss while it trained")
-            rp = gr.Dataframe(label="Asha, Rahul and Meera", wrap=True)
+            rp = gr.Dataframe(label="John, Rahul and Meera", wrap=True)
             rb.click(rule_view, [rm, rs], [rh, rt, rp])
             lb.click(model_view, [rm, rs], [rh, rt, rw, rl, rp])
         with gr.Tab("📉 How a model learns"):
@@ -308,7 +308,7 @@ def build_ui():
             xo = gr.HTML()
             xb.click(next_view, [xt, xc], [xh, xtab])
             xw.click(write_view, [xt, xc, xtemp, xs], xo)
-        gr.Markdown("<sub>ExampleBank, Asha, Rahul, Meera and every payment, bill and help-desk reply here are invented "
+        gr.Markdown("<sub>ExampleBank, John, Rahul, Meera and every payment, bill and help-desk reply here are invented "
                     "for teaching. The tokenizer and the embeddings are small hand-made versions of what real models "
                     "learn; the learning, the neural network and the next-word model are real code, run in your "
                     "browser's session.</sub>")

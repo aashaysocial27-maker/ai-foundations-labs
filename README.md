@@ -9,7 +9,7 @@ duplicate payments), then see where each of the following tracks fits.
 | Part | What you do | The idea |
 |---|---|---|
 | 1 | The map | The five circles |
-| 2 | Meet Asha, Rahul and Meera | Labelled data |
+| 2 | Meet John, Rahul and Meera | Labelled data |
 | 3 | Write a rule | AI before learning |
 | 4 | Let it learn | Machine learning: weights learned from examples |
 | 5 | How it learns | Loss, gradient descent, learning rate |

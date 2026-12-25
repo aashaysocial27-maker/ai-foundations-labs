@@ -23,7 +23,7 @@ spot those duplicate payments.
 | Part | What you do | The idea it teaches |
 |---|---|---|
 | 1 | The map | The five circles, and what each adds |
-| 2 | Meet Asha, Rahul and Meera | Data: examples with the right answer |
+| 2 | Meet John, Rahul and Meera | Data: examples with the right answer |
 | 3 | Write a rule | AI before learning: people write the rules |
 | 4 | Let it learn | Machine learning: the computer finds the rule |
 | 5 | How it learns | Loss, gradient descent, learning rate |
@@ -57,11 +57,11 @@ roadmap.circles()   # What: Show the five circles and what each means at Example
 
     # ------------------------------------------------------------------ Part 2
     md("""
-## Part 2 · Meet Asha, Rahul and Meera
+## Part 2 · Meet John, Rahul and Meera
 
 Three customers each paid twice. Only two of them were charged twice by mistake:
 
-- **Asha** paid her electricity bill, the page timed out, and she pressed Pay again 4 minutes later.
+- **John** paid his electricity bill, the page timed out, and he pressed Pay again 4 minutes later.
 - **Rahul** bought two coffees a minute apart: one for a friend. Not a mistake.
 - **Meera**'s page timed out too; she paid again 25 minutes later, and the bill had gone up by ₹12 in between.
 
@@ -113,7 +113,7 @@ model.weights()   # What: Show what it learned. Why: a minus means "less likely 
     code('''rules.score(model.predict(test), test.duplicate)   # What: Score the model on the same 1,000 new pairs. Why: a fair race against the rule.'''),
     code('''people = data.PEOPLE.copy()   # What: A copy of the three customers. Why: we add the model's answer next to theirs.
 people["model: chance it's a duplicate"] = model.prob(people).round(2)   # What: The model's probability for each. Why: see if it got them right.
-people[["person", "duplicate", "model: chance it's a duplicate"]]   # What: The right answer next to the model's. Why: Asha and Meera high, Rahul low.'''),
+people[["person", "duplicate", "model: chance it's a duplicate"]]   # What: The right answer next to the model's. Why: John and Meera high, Rahul low.'''),
     md("""
 Recall jumps from about 49% to about 94%, and false alarms drop from over a hundred to a handful. The model learned
 things nobody wrote down: *minutes apart matters most, bills and timeouts matter, coffee doesn't count*.
@@ -307,7 +307,7 @@ two.next_words("your refund")   # What: Its probabilities for the word after "yo
     # What: Start from "your refund" and keep adding the next word. Why: this is how every LLM writes, one token at a time.'''),
     md("""
 With 1 word of context it writes nonsense (*"your refund has been blocked for waiting"*). With 2 or 3 it writes
-*"your refund was sent today."* It sounds right, and it's **made up**: the model has never seen Asha's refund. It
+*"your refund was sent today."* It sounds right, and it's **made up**: the model has never seen John's refund. It
 only knows which words usually follow which, and that sentence was common in its training text. Stating something
 fluent that nobody checked is a **hallucination**, and LLMs do it for the same reason: they're trained to sound likely,
 not to be true. Fixing that, by giving the model the right text to read, is what the RAG track is about.

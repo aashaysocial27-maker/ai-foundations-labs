@@ -54,9 +54,9 @@
    - c) Searches the internet
    - d) Runs rules written by experts
 
-10. The toy model writes 'your refund was sent today' for Asha. Why can't you trust it?
+10. The toy model writes 'your refund was sent today' for John. Why can't you trust it?
    - a) It's a toy
    - b) The temperature was 0
-   - c) It continues patterns from its training text; it has never seen Asha's account
+   - c) It continues patterns from its training text; it has never seen John's account
    - d) It's correct
 

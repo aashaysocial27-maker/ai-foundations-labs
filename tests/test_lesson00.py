@@ -12,7 +12,7 @@ def test_data():
     tr, te = data.payments("train"), data.payments("test")
     assert len(tr) == 2000 and len(te) == 1000
     assert 0.2 < tr.duplicate.mean() < 0.35
-    assert list(data.PEOPLE.person) == ["Asha", "Rahul", "Meera"] and list(data.PEOPLE.duplicate) == [1, 0, 1]
+    assert list(data.PEOPLE.person) == ["John", "Rahul", "Meera"] and list(data.PEOPLE.duplicate) == [1, 0, 1]
 
 
 def test_rule_vs_model():
@@ -23,7 +23,7 @@ def test_rule_vs_model():
     assert r["recall %"] < 60 and r["false alarms"] > 100
     assert s["recall %"] > 90 and s["precision %"] > 90 and s["false alarms"] < 30
     p = m.prob(data.PEOPLE)
-    assert p[0] > 0.9 and p[1] < 0.5 and p[2] > 0.9          # Asha, Rahul, Meera
+    assert p[0] > 0.9 and p[1] < 0.5 and p[2] > 0.9          # John, Rahul, Meera
     assert m.losses[-1] < m.losses[0] / 3
 
 

@@ -36,8 +36,8 @@ QUESTIONS = [
      ["Looks answers up in a database", "Predicts the next token, again and again", "Searches the internet",
       "Runs rules written by experts"], "b",
      "Everything else (chat, code, summaries) is built on that one skill, learned at enormous scale."),
-    ("The toy model writes 'your refund was sent today' for Asha. Why can't you trust it?",
-     ["It's a toy", "It continues patterns from its training text; it has never seen Asha's account",
+    ("The toy model writes 'your refund was sent today' for John. Why can't you trust it?",
+     ["It's a toy", "It continues patterns from its training text; it has never seen John's account",
       "The temperature was 0", "It's correct"], "b",
      "Fluent isn't true. Give it the right facts (Track 2, RAG) and check it (Track 5, Evals)."),
 ]
